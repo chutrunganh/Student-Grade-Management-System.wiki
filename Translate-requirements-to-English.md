@@ -38,4 +38,4 @@
 
 * n) Exit the program.
 
-_**Sorry but the detail instructions on how the program works step by step as well as comments in the source code are not available in English. Since this is not my native language, I find it challenging to fully convey my ideas. Maybe I will add a translation version someday.**_
+_**Sorry but the detail instructions on how the program works step by step as well as comments in the source code are not available in English. Since this is not my native language, I find it challenging to fully convey my ideas. Maybe I will add a translated version someday.**_
